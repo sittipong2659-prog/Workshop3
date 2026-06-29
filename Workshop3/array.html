@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Array Table</title>
+</head>
+<body>
+
+<h2 style="text-align:center">รายการผลไม้</h2>
+
+<script>
+let fruits =[
+    {name: "ส้มโอ", qty: 2,saka:100},
+    {name: "มะม่วง", qty: 3,saka:80}
+];     
+let fruit = ["ส้มโอ","มะม่วง","ทุเรียน","แตงโม","มะพร้าว"];
+let img = ["o","m","t","r","p"];
+let price = [100,80,250,60,120];
+let unit = ["กก","กก","กก","ลูก","ลูก"];
+let qty = [2,3,1,5,2];
+
+let total = 0;
+
+document.write("<table border='1' style='margin-left:0;'>");
+document.write("<tr><th>ผลไม้</th><th>ราคา</th><th>หน่วย</th><th>จำนวน</th><th>รวม</th></tr>");
+
+for(let i=0;i<fruit.length;i++){
+let sum = price[i]*qty[i];
+total += sum;
+
+document.write(
+`<tr>
+<td>${fruit[i]}<br><img src='imgs/${img[i]}.png' width='60'></td>
+<td>${price[i]}</td>
+<td>${unit[i]}</td>
+<td>${qty[i]}</td>
+<td>${sum}</td>
+</tr>`
+);
+}
+
+document.write(`<tr><td colspan='4'>รวมทั้งหมด</td><td>${total}</td></tr>`);
+document.write("</table>");
+</script>
+
+</body>
+</html>

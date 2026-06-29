@@ -1,0 +1,32 @@
+<htm1>
+    <head>
+
+    </head>
+    <body>
+        <h1>ทดลอง  Js</h1>
+        <script src="script.js"></script>
+        <script>
+            let student = "สมพงษ์"
+            let midterm = 51;
+            let fianl = 20;
+            let sum =midterm+fianl;
+            let mark = 75;
+            console.log(mark);
+            document.write("<h2>",student,"ได้คะแนน",mark,"<hr>","ได้คะแนนกลางภาค",midterm,"<hr>","ได้คะแนนปลายภาค",fianl,"<hr>","ได้คะแนนรวม",midterm+fianl,"</h2>");
+            if(sum>=50){grade="P";}else{grade="F";}
+            document.write("<h3>เกรด:",grade,"</h3>")
+            let Grade =null;
+            if(sum >= 80){
+                Grade="A";
+            }else if(sum >=70 ) {
+              Grade = "B";
+            }else if(sum >=60 ) {
+            Grade = "C";
+            }else if(sum >=50 ) {
+            Grade = "D";
+            } else 
+                Grade = "F";
+            document.write("<h3>เกรด:" , Grade , "</h3>")
+     </script>
+     </body>
+    </htm1>             
